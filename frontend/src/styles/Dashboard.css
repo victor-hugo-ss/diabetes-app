@@ -1,0 +1,55 @@
+/* frontend/src/styles/Dashboard.css */
+
+.dashboard-container {
+  text-align: center;
+  padding: 20px;
+}
+
+/* 🔹 Melhorando o estilo do filtro de gráficos */
+.dashboard-filter {
+  max-width: 320px;
+  margin: 0 auto 20px auto;
+}
+
+.dashboard-filter label {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.dashboard-filter select {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 2px solid #007bff;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+  color: #333;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+/* 🔹 Efeito ao passar o mouse */
+.dashboard-filter select:hover {
+  background-color: #e9ecef;
+  border-color: #0056b3;
+}
+
+/* 🔹 Efeito ao focar no select */
+.dashboard-filter select:focus {
+  outline: none;
+  border-color: #0056b3;
+  box-shadow: 0px 0px 5px rgba(0, 91, 187, 0.5);
+}
+
+/* 🔹 Caixa onde o gráfico será exibido */
+.dashboard-graph {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 400px; /* Define um tamanho fixo para os gráficos */
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
